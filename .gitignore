@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.hypothesis/
+*.sqlite3
+*.mp4
+frames/
+.env
+.env.*
+.DS_Store
